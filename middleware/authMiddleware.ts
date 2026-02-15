@@ -37,6 +37,7 @@ export const verifyToken = (
       }
 
       (req as any).user = decoded;
+      console.log(decoded);
       next();
     } catch {
       return res.status(401).json({
